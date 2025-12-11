@@ -45,7 +45,7 @@ def update_crc32_in_file(filename):
 
 if __name__ == "__main__":
     if len(sys.argv) != 2:
-        print("Usage: python update_crc.py <filename>")
+        print("Usage: python fixcrc_uboot_env.py <filename>")
         sys.exit(1)
     
     update_crc32_in_file(sys.argv[1])
